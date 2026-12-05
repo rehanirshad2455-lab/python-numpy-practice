@@ -1,9 +1,5 @@
 # 🧮 Python NumPy Practice
 
-
-\
-
-
 A hands-on repository documenting my journey of learning and practicing **NumPy**, a fundamental Python library for numerical computing, data analysis, and Machine Learning.
 
 This repository contains practical exercises, coding tasks, and implementations designed to strengthen my understanding of NumPy concepts through consistent hands-on practice.
